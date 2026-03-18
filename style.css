@@ -1,0 +1,103 @@
+#container {
+    width: 100%;
+    height: 100%;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.link {
+    text-decoration: none;
+    color: #000;
+    font-size: 20px;
+    font-weight: regular;
+    margin: 10px;
+    padding: 4px 15px;
+    border: 1px solid #000;
+    border-radius: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    font-family: 'Helvetica', sans-serif;
+}
+
+.link:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+body {
+    background-color: #f0f0f0;
+    font-family: 'Helvetica', sans-serif;
+    margin: 0;
+    padding: 0;
+}   
+
+.lets-go-btn {
+    display: block;
+    margin: 40px auto;
+    padding: 20px 48px;
+    font-size: 22px;
+    font-family: 'Helvetica', sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid #000;
+    border-radius: 12px;
+    background-color: #000;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.lets-go-btn:hover {
+    background-color: #ff781f;
+    color: #ffffff;
+}
+
+.week {
+    width: 100%;
+}
+
+.title {
+    border-bottom: 1px solid black;
+    padding: 30px 40px;
+    cursor: pointer;
+    background: rgb(255, 128, 0);
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.title:hover {
+    background: white;
+    color: rgb(255, 128, 0);
+}
+
+.content {
+    padding: 40px;
+    display: none;
+    border-bottom: 1px solid black;
+    font-size: 32px;
+    line-height: 1.6;
+}
+
+.power-t {
+    transition: filter 0.3s ease;
+}
+
+.announcement {
+    display: none;
+    background: rgb(255, 128, 0);
+    margin-top: 40px;
+    padding: 40px;
+    text-align: center;
+    font-size: 120px;
+    font-weight: bold;
+    line-height: 1;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.announcement:hover {
+    background: #fff;
+    color: rgb(255, 128, 0);
+}
